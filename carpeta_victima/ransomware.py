@@ -46,9 +46,11 @@ def simular_ataque():
     # Dejar la nota de rescate
     ruta_nota = os.path.join(CARPETA_VICTIMA, 'LEEME_PARA_RECUPERAR_TUS_ARCHIVOS.txt')
     with open(ruta_nota, 'w') as f:
-        f.write("¡Tus archivos han sido cifrados!\n")
-        f.write("Para recuperarlos, necesitas pagar un rescate.\n")
-        f.write("Esto es solo una simulación educativa.\n")
+        f.write("¡Tus archivos han sido Secuestrados... En realidad fueron cifrados pero así es más realista!\n")
+        f.write("Si los quiere otra vez pirobo, pague el rescate 25.000.000 de pesos.\n")
+        f.write("los tiene que depositar al siguiente número de cuenta 3053354908 en Nequi lo antes posible.\n")
+        f.write("Si se lo sapea a la policia borramos su información y nos perdemos para siempre.\n")
+        f.write("Tiene 6 horas para hacerlo. pasado ese tiempo digale adios a su puta información\n")
     print(">>> NOTA DE RESCATE CREADA.")
     print(">>> ATAQUE SIMULADO COMPLETADO.")
 
