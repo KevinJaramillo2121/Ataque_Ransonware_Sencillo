@@ -1,0 +1,62 @@
+ID  | Nombre Completo           | Cargo                       | Email                       | Teléfono
+------------------------------------------------------------------------------------------------------------
+001 | Ana María Torres Rojas    | Gerente General             | atorres@empresa.com         | 3001234567
+002 | Carlos Alberto Martínez   | Jefe de Ventas              | cmartinez@empresa.com       | 3019876543
+003 | Juliana Andrea Gómez      | Contadora Principal         | jgomez@empresa.com          | 3124567890
+004 | Andrés Felipe López       | Auxiliar RRHH               | alopez@empresa.com          | 3206549871
+005 | Sofía Ramírez Pérez       | Directora de Marketing      | sramirez@empresa.com        | 3105558901
+006 | Mateo Vargas Giraldo      | Líder Técnico (IT)          | mvargas@empresa.com         | 3112223344
+007 | Valentina Castro Ortiz    | Especialista en SEO         | vcastro@empresa.com         | 3138887766
+008 | Daniel Herrera Jiménez    | Analista Financiero         | dherrera@empresa.com        | 3141239876
+009 | Isabella Morales Silva    | Diseñadora Gráfica Senior   | imorales@empresa.com        | 3156781234
+010 | Sebastián Rojas Muñoz     | Desarrollador Backend       | srojas@empresa.com          | 3169874561
+011 | Camila Díaz Ríos          | Desarrolladora Frontend     | cdiaz@empresa.com           | 3174563210
+012 | Alejandro Peña Vera       | Soporte Técnico Nivel 2     | apena@empresa.com           | 3187896541
+013 | Gabriela Cárdenas Mora    | Gerente de Producto (PO)    | gcardenas@empresa.com       | 3195554321
+014 | Nicolás Rincón Flórez     | Ejecutivo de Cuenta Clave   | nrincon@empresa.com         | 3201112233
+015 | Valeria Soto Londoño      | Asistente Administrativa    | vsoto@empresa.com           | 3217778899
+016 | Samuel Bustamante Mesa    | Practicante de Contaduría   | practicante.cont@empresa.com| 3224445566
+017 | Mariana Pineda Correa     | Community Manager           | mpineda@empresa.com         | 3236547890
+018 | Felipe Quintero Alzate    | Analista de Datos (BI)      | fquintero@empresa.com       | 3009998877
+019 | Antonia Gil Romero        | Coordinadora de Logística   | agil@empresa.com            | 3012345678
+020 | Martín Hoyos Osorio       | Abogado Corporativo         | mhoyos@empresa.com          | 3028765432
+021 | Lucas Mendoza Castillo    | Analista de Calidad (QA)    | lmendoza@empresa.com        | 3031122334
+022 | Lucía Beltrán Ríos        | Especialista en UX/UI       | lbeltran@empresa.com        | 3045556677
+023 | Benjamín Soto Nuñez       | Arquitecto de Software      | bsoto@empresa.com           | 3058889900
+024 | Martina Ocampo Vélez      | Asistente de Gerencia       | mocampo@empresa.com         | 3102345678
+025 | Maximiliano Paredes       | Tesorero                    | mparedes@empresa.com        | 3118765432
+026 | Victoria Luna Salazar     | Gestora de Talento Humano   | vluna@empresa.com           | 3123459876
+027 | Emiliano Arias Cano       | Ingeniero DevOps            | earias@empresa.com          | 3136541234
+028 | Renata Flores Benítez     | Gerente de Cuentas Junior   | rflores@empresa.com         | 3147894561
+029 | Lorenzo Acuña Prado       | Auditor Interno             | lacuna@empresa.com          | 3154567890
+030 | Regina Vega Santos        | Especialista en Contenido   | rvega@empresa.com           | 3161234567
+031 | Dante Ponce Gallardo      | Técnico de Mantenimiento    | dponce@empresa.com          | 3179876543
+032 | Catalina Rivas Guzmán     | Coordinadora de Proyectos   | crivas@empresa.com          | 3184561239
+033 | Matías Bravo Ibarra       | Analista de Compras         | mbravo@empresa.com          | 3196549871
+034 | Aitana Solís Cabrera      | Recepcionista Bilingüe      | asolis@empresa.com          | 3207891234
+035 | Leonardo Báez Cotto       | Diseñador de Producto       | lbaez@empresa.com           | 3211237890
+036 | Mía Espinoza Meléndez     | Pasante de Marketing        | pasante.mktg@empresa.com    | 3229873210
+037 | Adrián Coronado Del Río   | Especialista en Cibers      | acoronado@empresa.com       | 3234569876
+038 | Paula Marino Pizarro      | Analista de Nómina          | pmarino@empresa.com         | 3007896543
+039 | Gael Pardo Tovar          | Mensajero Interno           | gpardo@empresa.com          | 3014563218
+040 | Amanda Soler Oquendo      | Directora de Operaciones    | asoler@empresa.com          | 3026547891
+041 | Ignacio Vargas Belmonte   | Coordinador de Seguridad TI | ivargas@empresa.com         | 3037896542
+042 | Alma Cifuentes Durán      | Asistente de Ventas         | acifuentes@empresa.com      | 3043217890
+043 | Joaquín Méndez Cabrera    | Analista de Inventarios     | jmendez@empresa.com         | 3056543217
+044 | Elisa Fuentes Maldonado   | Psicóloga Organizacional    | efuentes@empresa.com        | 3069876541
+045 | Simón Arias Gaitán        | Ingeniero de Redes          | sarias@empresa.com          | 3074567893
+046 | Celeste Lozano Duarte     | Secretaria Ejecutiva        | clozano@empresa.com         | 3081122334
+047 | Thiago Méndez Calderón    | Analista de Riesgos         | tmendez@empresa.com         | 3099876543
+048 | Zoe Camacho Barreto       | Coordinadora de Marketing   | zcamacho@empresa.com        | 3106789123
+049 | Julián Morales Quintero   | Auxiliar Contable           | jmorales@empresa.com        | 3111234568
+050 | Daniela Serrano Olarte    | Especialista en Ventas B2B  | dserrano@empresa.com        | 3123456789
+051 | Pedro Ríos Benavides      | Ingeniero de Soporte        | prios@empresa.com           | 3132345678
+052 | Sara Cuellar Villalba     | Coordinadora de Comunicacion| scuellar@empresa.com        | 3143456781
+053 | Franco Jiménez Restrepo   | Auxiliar Logístico          | fjimenez@empresa.com        | 3158765432
+054 | Amelia González Cueto     | Directora Financiera        | agonzalez@empresa.com       | 3162349870
+055 | Esteban Salazar Páez      | Analista de Seguridad TI    | esalazar@empresa.com        | 3179998888
+056 | Ivanna Torres Beltrán     | Auxiliar de Recursos Humanos| itorres@empresa.com         | 3185556677
+057 | Rodrigo Pérez Villamil    | Líder de Proyectos TI       | rperez@empresa.com          | 3196665544
+058 | Ángela Romero Zuluaga     | Especialista en Capacitación| aromero@empresa.com         | 3203332211
+059 | Emilse Ávila Corredor     | Coordinadora de Compras     | eavila@empresa.com          | 3217896543
+060 | Hugo Ramírez Buitrago     | Técnico en Seguridad Física | hramirez@empresa.com        | 3222345678

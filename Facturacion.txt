@@ -1,0 +1,58 @@
+Factura    | Cliente                      | Fecha      | Monto         | Estado
+------------------------------------------------------------------------------------
+F-2025-001 | Industrias ABC S.A.          | 15/07/2025 | $8,500,000    | Pagada
+F-2025-002 | Comercial XYZ Ltda.          | 17/07/2025 | $3,200,000    | Vencida
+F-2025-003 | Proveedora QRS               | 19/07/2025 | $1,750,000    | Pagada
+F-2025-004 | Logística Integral           | 22/07/2025 | $12,300,000   | Pendiente
+F-2025-005 | Soluciones Tech Colombia     | 25/07/2025 | $5,800,000    | Pagada
+F-2025-006 | Asesorías Contables J&J      | 28/07/2025 | $2,100,000    | Pendiente
+F-2025-007 | Mercadeo Digital Pro         | 01/08/2025 | $4,550,000    | Pagada
+F-2025-008 | Construcciones Civiles S.A.S | 03/08/2025 | $25,000,000   | Pendiente
+F-2025-009 | Industrias ABC S.A.          | 05/08/2025 | $4,250,000    | Pagada
+F-2025-010 | Dotaciones Industriales      | 08/08/2025 | $950,000      | Anulada
+F-2025-011 | Comercial XYZ Ltda.          | 10/08/2025 | $6,400,000    | Pendiente
+F-2025-012 | Servicios Legales Asociados  | 12/08/2025 | $7,900,000    | Pagada
+F-2025-013 | Innovación Gráfica           | 15/08/2025 | $3,150,000    | Pendiente
+F-2025-014 | Soluciones Tech Colombia     | 18/08/2025 | $11,200,000   | Pendiente
+F-2025-015 | Logística Integral           | 20/08/2025 | $7,800,000    | En Proceso
+F-2025-016 | Alimentos del Valle          | 21/08/2025 | $1,600,000    | En Proceso
+F-2025-017 | Asesorías Contables J&J      | 22/08/2025 | $2,100,000    | Pagada
+F-2025-018 | Mercadeo Digital Pro         | 23/08/2025 | $5,200,000    | Vencida
+F-2025-019 | Construcciones Civiles S.A.S | 25/08/2025 | $12,500,000   | Pagada
+F-2025-020 | Dotaciones Industriales      | 26/08/2025 | $1,100,000    | Pagada
+F-2025-021 | Importaciones Globales       | 28/08/2025 | $18,900,000   | Pendiente
+F-2025-022 | Papelería El Sol             | 30/08/2025 | $850,000      | Pagada
+F-2025-023 | Servicios Legales Asociados  | 01/09/2025 | $7,900,000    | Pendiente
+F-2025-024 | Innovación Gráfica           | 02/09/2025 | $2,500,000    | Pagada
+F-2025-025 | Redes y Conectividad         | 04/09/2025 | $4,800,000    | Pendiente
+F-2025-026 | Logística Integral           | 05/09/2025 | $9,200,000    | Pagada
+F-2025-027 | Alimentos del Valle          | 08/09/2025 | $2,300,000    | Pendiente
+F-2025-028 | CompuMundo                   | 10/09/2025 | $14,600,000   | En Proceso
+F-2025-029 | LimpiezaTotal                | 11/09/2025 | $780,000      | Pagada
+F-2025-030 | Industrias ABC S.A.          | 12/09/2025 | $6,100,000    | Anulada
+F-2025-031 | Tecnología Global            | 15/09/2025 | $22,500,000   | Pendiente
+F-2025-032 | Comercial XYZ Ltda.          | 16/09/2025 | $3,900,000    | En Proceso
+F-2025-033 | Dotaciones Seguras           | 18/09/2025 | $1,250,000    | Pagada
+F-2025-034 | Insumos Generales            | 19/09/2025 | $550,000      | Pendiente
+F-2025-035 | Soluciones Tech Colombia     | 22/09/2025 | $8,800,000    | Vencida
+F-2025-036 | PrintTech Ltda.              | 23/09/2025 | $1,950,000    | Pagada
+F-2025-037 | Energía Verde S.A.           | 24/09/2025 | $15,400,000   | Pagada
+F-2025-038 | Transporte Andino Ltda.      | 25/09/2025 | $4,600,000    | Pendiente
+F-2025-039 | Agroinsumos del Norte        | 27/09/2025 | $2,800,000    | En Proceso
+F-2025-040 | Consultores Financieros Alfa | 28/09/2025 | $9,700,000    | Pagada
+F-2025-041 | Editorial Letras Vivas       | 30/09/2025 | $1,350,000    | Vencida
+F-2025-042 | Tecnología Global            | 02/10/2025 | $11,900,000   | Pagada
+F-2025-043 | MueblesCorpo S.A.S           | 03/10/2025 | $6,250,000    | Pendiente
+F-2025-044 | Dotaciones Seguras           | 05/10/2025 | $2,300,000    | En Proceso
+F-2025-045 | Papelería El Sol             | 06/10/2025 | $890,000      | Pagada
+F-2025-046 | RedNet Comunicaciones        | 08/10/2025 | $13,200,000   | Pendiente
+F-2025-047 | Innovación Gráfica           | 10/10/2025 | $2,750,000    | Pagada
+F-2025-048 | Agroinsumos del Norte        | 12/10/2025 | $3,500,000    | Anulada
+F-2025-049 | Transporte Andino Ltda.      | 13/10/2025 | $5,800,000    | Pagada
+F-2025-050 | Servicios Legales Asociados  | 15/10/2025 | $6,900,000    | Pendiente
+F-2025-051 | CompuMundo                   | 17/10/2025 | $16,400,000   | Pagada
+F-2025-052 | LimpiezaTotal                | 18/10/2025 | $980,000      | Vencida
+F-2025-053 | Redes y Conectividad         | 20/10/2025 | $7,100,000    | En Proceso
+F-2025-054 | Consultores Financieros Alfa | 22/10/2025 | $8,400,000    | Pagada
+F-2025-055 | Energía Verde S.A.           | 23/10/2025 | $12,800,000   | Pendiente
+F-2025-056 | Importaciones Globales       | 25/10/2025 | $19,700,000   | En Proceso

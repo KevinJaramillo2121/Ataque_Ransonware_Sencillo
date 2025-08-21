@@ -1,0 +1,72 @@
+ID  | Nombre Completo           | Cargo                       | Salario Mensual | Fecha Pago
+---------------------------------------------------------------------------------------------
+001 | Ana María Torres Rojas    | Gerente General             | $12,500,000     | 30/08/2025
+002 | Carlos Alberto Martínez   | Jefe de Ventas              | $8,000,000      | 30/08/2025
+003 | Juliana Andrea Gómez      | Contadora Principal         | $6,500,000      | 30/08/2025
+004 | Andrés Felipe López       | Auxiliar RRHH               | $3,200,000      | 30/08/2025
+005 | Sofía Ramírez Pérez       | Directora de Marketing      | $9,000,000      | 30/08/2025
+006 | Mateo Vargas Giraldo      | Líder Técnico (IT)          | $9,500,000      | 30/08/2025
+007 | Valentina Castro Ortiz    | Especialista en SEO         | $4,800,000      | 30/08/2025
+008 | Daniel Herrera Jiménez    | Analista Financiero         | $5,200,000      | 30/08/2025
+009 | Isabella Morales Silva    | Diseñadora Gráfica Senior   | $5,500,000      | 30/08/2025
+010 | Sebastián Rojas Muñoz     | Desarrollador Backend       | $7,000,000      | 30/08/2025
+011 | Camila Díaz Ríos          | Desarrolladora Frontend     | $6,800,000      | 30/08/2025
+012 | Alejandro Peña Vera       | Soporte Técnico Nivel 2     | $4,000,000      | 30/08/2025
+013 | Gabriela Cárdenas Mora    | Gerente de Producto (PO)    | $8,500,000      | 30/08/2025
+014 | Nicolás Rincón Flórez     | Ejecutivo de Cuenta Clave   | $4,500,000      | 30/08/2025
+015 | Valeria Soto Londoño      | Asistente Administrativa    | $2,800,000      | 30/08/2025
+016 | Samuel Bustamante Mesa    | Practicante de Contaduría   | $1,300,000      | 30/08/2025
+017 | Mariana Pineda Correa     | Community Manager           | $3,800,000      | 30/08/2025
+018 | Felipe Quintero Alzate    | Analista de Datos (BI)      | $6,000,000      | 30/08/2025
+019 | Antonia Gil Romero        | Coordinadora de Logística   | $4,200,000      | 30/08/2025
+020 | Martín Hoyos Osorio       | Abogado Corporativo         | $7,500,000      | 30/08/2025
+021 | Lucas Mendoza Castillo    | Analista de Calidad (QA)    | $5,500,000      | 30/09/2025
+022 | Lucía Beltrán Ríos        | Especialista en UX/UI       | $6,200,000      | 30/09/2025
+023 | Benjamín Soto Nuñez       | Arquitecto de Software      | $11,000,000     | 30/09/2025
+024 | Martina Ocampo Vélez      | Asistente de Gerencia       | $3,500,000      | 30/09/2025
+025 | Maximiliano Paredes       | Tesorero                    | $6,800,000      | 30/09/2025
+026 | Victoria Luna Salazar     | Gestora de Talento Humano   | $4,800,000      | 30/09/2025
+027 | Emiliano Arias Cano       | Ingeniero DevOps            | $9,800,000      | 30/09/2025
+028 | Renata Flores Benítez     | Gerente de Cuentas Junior   | $3,800,000      | 30/09/2025
+029 | Lorenzo Acuña Prado       | Auditor Interno             | $5,900,000      | 30/09/2025
+030 | Regina Vega Santos        | Especialista en Contenido   | $4,500,000      | 30/09/2025
+031 | Dante Ponce Gallardo      | Técnico de Mantenimiento    | $2,900,000      | 30/09/2025
+032 | Catalina Rivas Guzmán     | Coordinadora de Proyectos   | $5,300,000      | 30/09/2025
+033 | Matías Bravo Ibarra       | Analista de Compras         | $3,900,000      | 30/09/2025
+034 | Aitana Solís Cabrera      | Recepcionista Bilingüe      | $2,600,000      | 30/09/2025
+035 | Leonardo Báez Cotto       | Diseñador de Producto       | $7,200,000      | 30/09/2025
+036 | Mía Espinoza Meléndez     | Pasante de Marketing        | $1,300,000      | 30/09/2025
+037 | Adrián Coronado Del Río   | Especialista en Cibersegurid| $8,900,000      | 30/09/2025
+038 | Paula Marino Pizarro      | Analista de Nómina          | $4,100,000      | 30/09/2025
+039 | Gael Pardo Tovar          | Mensajero Interno           | $1,800,000      | 30/09/2025
+040 | Amanda Soler Oquendo      | Directora de Operaciones    | $10,500,000     | 30/09/2025
+041 | Joaquín Ramírez Duarte    | Coordinador de Ventas       | $6,700,000      | 30/09/2025
+042 | Elena Vargas Castaño      | Ingeniera de Soporte Nivel 1| $3,200,000      | 30/09/2025
+043 | Samuel Ortega Lozano      | Director Financiero         | $11,800,000     | 30/09/2025
+044 | Natalia Fuentes Arbeláez  | Psicóloga Organizacional    | $5,200,000      | 30/09/2025
+045 | Julián Ceballos Londoño   | Ingeniero de Redes          | $7,900,000      | 30/09/2025
+046 | Manuela Sierra Corredor   | Auxiliar Contable           | $2,900,000      | 30/09/2025
+047 | Esteban Arango Cardona    | Director Comercial          | $10,200,000     | 30/09/2025
+048 | Laura Villalobos Torres   | Especialista en Marketing   | $5,800,000      | 30/09/2025
+049 | Ricardo Peña Cuéllar      | Desarrollador Full Stack    | $8,600,000      | 30/09/2025
+050 | Fernanda Cruz Lema        | Diseñadora UX/UI            | $6,400,000      | 30/09/2025
+051 | Hugo Castillo Suárez      | Abogado Laboral             | $7,300,000      | 30/09/2025
+052 | Claudia Méndez Parra      | Secretaria Ejecutiva        | $2,700,000      | 30/09/2025
+053 | Iván Torres Galeano       | Ingeniero QA Automatización | $6,900,000      | 30/09/2025
+054 | Sofía Cifuentes Molina    | Community Manager Senior    | $4,200,000      | 30/09/2025
+055 | Marcos Herrera Bedoya     | Ingeniero de Datos          | $9,200,000      | 30/09/2025
+056 | Valeria Muñoz Carvajal    | Analista de Talento Humano  | $4,500,000      | 30/09/2025
+057 | Andrés Gutiérrez Zapata   | Coordinador de Compras      | $6,100,000      | 30/09/2025
+058 | Daniela Romero Correa     | Diseñadora de Modas         | $4,700,000      | 30/09/2025
+059 | Mateo Cáceres Prieto      | Auditor de Sistemas         | $8,100,000      | 30/09/2025
+060 | Camila Fajardo Rincón     | Ingeniera DevOps            | $9,500,000      | 30/09/2025
+061 | Mauricio León Cabrera     | Director de Innovación      | $12,200,000     | 30/09/2025
+062 | Isabella Paredes Hoyos    | Auxiliar de Logística       | $2,600,000      | 30/09/2025
+063 | Cristian Jaramillo Peña   | Product Owner               | $8,400,000      | 30/09/2025
+064 | Mariana Díaz González     | Coordinadora de Eventos     | $4,000,000      | 30/09/2025
+065 | Nicolás Vargas Bustos     | Diseñador Industrial        | $5,600,000      | 30/09/2025
+066 | Valentina Torres Lozano   | Redactora de Contenidos     | $3,900,000      | 30/09/2025
+067 | Alejandro Cárdenas Ríos   | Analista de Seguridad       | $7,800,000      | 30/09/2025
+068 | Jimena Lozano Patiño      | Asistente de Nómina         | $2,800,000      | 30/09/2025
+069 | Juan Esteban Palacios     | Director de Operaciones     | $11,500,000     | 30/09/2025
+070 | Catalina Guerra Ramos     | Secretaria Bilingüe         | $2,700,000      | 30/09/2025

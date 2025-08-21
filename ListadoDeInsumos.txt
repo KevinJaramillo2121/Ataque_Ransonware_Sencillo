@@ -1,0 +1,65 @@
+Código  | Insumo                           | Cantidad | Unidad    | Proveedor
+---------------------------------------------------------------------------------------
+INS-001 | Papel resma A4 75g               | 50       | cajas     | SuministrosOfi S.A.
+INS-002 | Tóner impresora HP LaserJet Pro  | 10       | unidades  | PrintTech Ltda.
+INS-003 | Cafetería (café, té, azúcar)     | 25       | bolsas    | AlimentosExpress
+INS-004 | Laptops Dell Inspiron 15"        | 5        | unidades  | Tecnología Global
+TEC-001 | Mouse inalámbrico Logitech       | 20       | unidades  | CompuMundo
+TEC-002 | Teclado ergonómico Microsoft     | 15       | unidades  | CompuMundo
+TEC-003 | Monitor LG 24" Full HD           | 8        | unidades  | Tecnología Global
+TEC-004 | Cable de red UTP Cat 6 (100m)    | 2        | rollos    | Redes y Conectividad
+PAP-001 | Bolígrafos negros                | 5        | cajas x50 | SuministrosOfi S.A.
+PAP-002 | Carpetas legajadoras A-Z         | 100      | unidades  | Papelería El Sol
+PAP-003 | Ganchos clip y de cosedora       | 30       | cajas     | SuministrosOfi S.A.
+ASE-001 | Jabón líquido antibacterial (1L) | 12       | botellas  | LimpiezaTotal
+ASE-002 | Toallas de papel para manos      | 40       | paquetes  | LimpiezaTotal
+ASE-003 | Bolsas de basura industriales    | 15       | paquetes  | Insumos Generales
+CAF-002 | Vasos desechables para café      | 10       | paquetes  | AlimentosExpress
+SEG-001 | Botiquín de primeros auxilios    | 3        | unidades  | Dotaciones Seguras
+MOB-001 | Silla ergonómica de oficina      | 15       | unidades  | MueblesCorpo
+MOB-002 | Escritorio en L 150x150cm        | 10       | unidades  | MueblesCorpo
+MOB-003 | Archivador metálico 4 gavetas    | 8        | unidades  | SuministrosOfi S.A.
+MOB-004 | Tablero acrílico 120x80cm        | 5        | unidades  | Papelería El Sol
+LIM-001 | Limpiador de vidrios (1 galón)   | 10       | galones   | LimpiezaTotal
+LIM-002 | Ambientador en spray             | 24       | unidades  | Insumos Generales
+LIM-003 | Cera para pisos autobrillante    | 5        | galones   | LimpiezaTotal
+LIM-004 | Guantes de látex                 | 20       | cajas x100| Dotaciones Seguras
+TEC-005 | Discos duros externos 2TB        | 10       | unidades  | Tecnología Global
+TEC-006 | Router Wi-Fi 6 de alta potencia  | 3        | unidades  | Redes y Conectividad
+TEC-007 | Proyector Epson PowerLite        | 2        | unidades  | CompuMundo
+TEC-008 | Baterías UPS de respaldo         | 12       | unidades  | Tecnología Global
+SEG-002 | Extintor de incendios multiprop. | 6        | unidades  | Dotaciones Seguras
+SEG-003 | Kit de cámaras de seguridad CCTV | 1        | kit de 8  | Redes y Conectividad
+SEG-004 | Detectores de humo               | 25       | unidades  | Dotaciones Seguras
+PAP-004 | Marcadores borrables (set x12)   | 15       | sets      | Papelería El Sol
+PAP-005 | Sobres de manila tamaño oficio   | 5        | cajas x100| SuministrosOfi S.A.
+CAF-003 | Agua en botellón (20L)           | 30       | botellones| AlimentosExpress
+CAF-004 | Galletas surtidas                | 8        | cajas     | AlimentosExpress
+GEN-001 | Baterías AA y AAA                | 10       | paquetes  | Insumos Generales
+GEN-002 | Pilas recargables AA             | 12       | paquetes  | Energía Verde
+GEN-003 | Linternas LED portátiles         | 5        | unidades  | Dotaciones Seguras
+GEN-004 | Cintas adhesivas transparentes   | 20       | rollos    | SuministrosOfi S.A.
+GEN-005 | Grapadoras metálicas grandes     | 10       | unidades  | Papelería El Sol
+TEC-009 | Memorias USB 32GB Kingston       | 25       | unidades  | Tecnología Global
+TEC-010 | Switch de red 24 puertos         | 2        | unidades  | Redes y Conectividad
+TEC-011 | Licencias de Microsoft Office 365| 40       | licencias | SoftSolutions SAS
+TEC-012 | Tarjetas gráficas Nvidia RTX 3060| 4        | unidades  | CompuMundo
+TEC-013 | Impresora multifuncional Epson Ec| 3        | unidades  | PrintTech Ltda.
+LIM-005 | Detergente en polvo (10kg)       | 6        | sacos     | LimpiezaTotal
+LIM-006 | Escobas industriales             | 15       | unidades  | Insumos Generales
+LIM-007 | Paños de microfibra              | 25       | paquetes  | LimpiezaTotal
+SEG-005 | Chalecos reflectivos             | 10       | unidades  | Dotaciones Seguras
+SEG-006 | Cascos de seguridad              | 12       | unidades  | Dotaciones Seguras
+SEG-007 | Guantes dieléctricos             | 5        | pares     | Dotaciones Seguras
+SEG-008 | Señalización de emergencia       | 20       | letreros  | Seguridad Integral SAS
+MOB-005 | Estantería metálica industrial   | 6        | unidades  | MueblesCorpo
+MOB-006 | Mesas de juntas 3m               | 2        | unidades  | MueblesCorpo
+MOB-007 | Sillones ejecutivos de cuero     | 5        | unidades  | SuministrosOfi S.A.
+MOB-008 | Cajoneras móviles                | 12       | unidades  | Papelería El Sol
+CAF-005 | Azúcar en sobres individuales    | 10       | cajas     | AlimentosExpress
+CAF-006 | Botellas de jugo surtido (500ml) | 20       | cajas     | AlimentosExpress
+CAF-007 | Servilletas blancas              | 25       | paquetes  | AlimentosExpress
+PAP-006 | Papel fotográfico brillante A4   | 5        | paquetes  | Papelería El Sol
+PAP-007 | Post-it de colores surtidos      | 15       | paquetes  | SuministrosOfi S.A.
+PAP-008 | Carpetas plásticas con broche    | 50       | unidades  | Papelería El Sol
+PAP-009 | Hojas cuadriculadas tamaño carta | 20       | paquetes  | SuministrosOfi S.A.
